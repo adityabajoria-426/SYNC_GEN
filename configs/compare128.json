@@ -1,0 +1,6 @@
+{
+  "size": 128, "base": 48, "batch": 2, "accumulate": 8, "steps": 20000,
+  "lr": 0.0002, "warmup": 500, "ema": 0.999, "condition_dropout": 0.10,
+  "precision": "auto", "workers": 2, "log_every": 50, "save_every": 1000,
+  "val_images": 64, "seed": 42
+}

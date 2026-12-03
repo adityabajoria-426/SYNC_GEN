@@ -1,0 +1,17 @@
+{
+  "name": "synthetic-image-v1",
+  "private": true,
+  "version": "0.1.0",
+  "description": "CPU-friendly V1 proof of concept for synthetic image generation with a Vite + React frontend.",
+  "scripts": {
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "frontend:preview": "npm --prefix frontend run preview",
+    "api:dev": "venv\\Scripts\\python.exe -m uvicorn api.server:app --host 127.0.0.1 --port 8000",
+    "prepare:data": "python scripts/prepare_data.py",
+    "train:vae": "python scripts/train_vae.py",
+    "generate:samples": "python scripts/generate_samples.py",
+    "evaluate": "python scripts/evaluate.py",
+    "compare:cnn": "python scripts/train_cnn_compare.py"
+  }
+}

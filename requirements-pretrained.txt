@@ -1,0 +1,8 @@
+# Install a matching torch/torchvision pair for your CPU or CUDA runtime first.
+diffusers==0.35.2
+transformers==4.55.4
+accelerate==1.10.1
+huggingface_hub==0.36.2
+safetensors>=0.5.3,<1
+Pillow>=10,<13
+numpy>=1.26,<3

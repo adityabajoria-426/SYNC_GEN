@@ -1,0 +1,308 @@
+{
+  "input_name": "Synthatic Image Gen.zip",
+  "input_bytes": 1982840335,
+  "counts": {
+    "files_in_archive": 42431,
+    "source": 33,
+    "notebook": 2,
+    "configuration": 3,
+    "documentation": 3,
+    "aggregate_csv": 8
+  },
+  "files": [
+    {
+      "path": "legacy/source/Synthatic Image Gen/api/server.py",
+      "kind": "source",
+      "original_sha256": "cccdb92e461f2a390667bac41d2a88a3c53e20d6f02376f58e48f72b10db6428",
+      "archived_sha256": "cccdb92e461f2a390667bac41d2a88a3c53e20d6f02376f58e48f72b10db6428"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/api/__init__.py",
+      "kind": "source",
+      "original_sha256": "4de7f34669848f670884c96cdd9ba7d0c10f017e0baf4eb21ad10dc5c5a92e49",
+      "archived_sha256": "4de7f34669848f670884c96cdd9ba7d0c10f017e0baf4eb21ad10dc5c5a92e49"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/Claude outputs/V2_CVAE_Colab.ipynb",
+      "kind": "notebook",
+      "original_sha256": "7d00c431a560896faedfda12b4627af1d977f720e3bf259851644558cbfc94bc",
+      "archived_sha256": "863f2014219e552c4ab8908f1ea22ad4772b64409b0b5c3c18d3d73c6b5507d1"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/config.py",
+      "kind": "source",
+      "original_sha256": "72a1ffb9635d9e595c54cbbc91ba9ced3bbc2d0e775ef79ec32301374b185326",
+      "archived_sha256": "72a1ffb9635d9e595c54cbbc91ba9ced3bbc2d0e775ef79ec32301374b185326"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/dashboard.html",
+      "kind": "source",
+      "original_sha256": "dc45d8493a7f462e0690fbeedd933196c9258ad95a6e19669ff773f841459dff",
+      "archived_sha256": "dc45d8493a7f462e0690fbeedd933196c9258ad95a6e19669ff773f841459dff"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/frontend/index.html",
+      "kind": "source",
+      "original_sha256": "2183b714c79a4e9ece16bd8341947c3038b4cffe968dfa3cb7304ecb8c6144c4",
+      "archived_sha256": "2183b714c79a4e9ece16bd8341947c3038b4cffe968dfa3cb7304ecb8c6144c4"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/frontend/package.json",
+      "kind": "configuration",
+      "original_sha256": "648316a497013abda25f253ccb6b6027a6577a69dd71f05ee37c605e9dbc22ec",
+      "archived_sha256": "648316a497013abda25f253ccb6b6027a6577a69dd71f05ee37c605e9dbc22ec"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/frontend/src/App.tsx",
+      "kind": "source",
+      "original_sha256": "56c8eba43e051a849ff15743d8214aac415139e968868fc7ea34fd71bbfa736c",
+      "archived_sha256": "56c8eba43e051a849ff15743d8214aac415139e968868fc7ea34fd71bbfa736c"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/frontend/src/data/pipeline.ts",
+      "kind": "source",
+      "original_sha256": "2c3618908ba36f700ede02d9c872f9de0debe9b3135ac919265252a1c80f0f72",
+      "archived_sha256": "2c3618908ba36f700ede02d9c872f9de0debe9b3135ac919265252a1c80f0f72"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/frontend/src/main.tsx",
+      "kind": "source",
+      "original_sha256": "806173917b12038a05079d5d10bee3b6679a7222e4c95bfc41ff737f0979b0a6",
+      "archived_sha256": "806173917b12038a05079d5d10bee3b6679a7222e4c95bfc41ff737f0979b0a6"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/frontend/src/styles.css",
+      "kind": "source",
+      "original_sha256": "8fcefd10021c5aa4e15b11b4fdb6ea123374135f54ca360601cbf8e4b3144c2b",
+      "archived_sha256": "8fcefd10021c5aa4e15b11b4fdb6ea123374135f54ca360601cbf8e4b3144c2b"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/frontend/tsconfig.json",
+      "kind": "configuration",
+      "original_sha256": "01fbb6b1715be2942cb6894012746d50fa5fd41aa72d3b5fdf5bafa4a12c4f19",
+      "archived_sha256": "01fbb6b1715be2942cb6894012746d50fa5fd41aa72d3b5fdf5bafa4a12c4f19"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/models/cgan_xray.py",
+      "kind": "source",
+      "original_sha256": "f3f738031f8619f766598c787a1a9bad5db793dfe35bddb2bb2ed77042943d3b",
+      "archived_sha256": "f3f738031f8619f766598c787a1a9bad5db793dfe35bddb2bb2ed77042943d3b"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/models/cvae.py",
+      "kind": "source",
+      "original_sha256": "5ea60aeb54c2005b0ee5430fda6dfdf944c818378d00c97fd68a207135b559b5",
+      "archived_sha256": "5ea60aeb54c2005b0ee5430fda6dfdf944c818378d00c97fd68a207135b559b5"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/models/cvae_xray.py",
+      "kind": "source",
+      "original_sha256": "6a8faebd5fb9017c9486a8f68b0150f80756c16438d0ac1f0fb9db588d053bc8",
+      "archived_sha256": "6a8faebd5fb9017c9486a8f68b0150f80756c16438d0ac1f0fb9db588d053bc8"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/models/denoiser.py",
+      "kind": "source",
+      "original_sha256": "978483f105f4744579e0c7d569b3ee0636dcc88ec9c87fcedec9bebaa1820b74",
+      "archived_sha256": "978483f105f4744579e0c7d569b3ee0636dcc88ec9c87fcedec9bebaa1820b74"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/models/vae.py",
+      "kind": "source",
+      "original_sha256": "d0deb943b51a3a9aecab23b3847a1d801de24f96d0391c271ebbfcfbb7e645e5",
+      "archived_sha256": "d0deb943b51a3a9aecab23b3847a1d801de24f96d0391c271ebbfcfbb7e645e5"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/models/__init__.py",
+      "kind": "source",
+      "original_sha256": "891930a9d6b4f985bf673c14723a9bead8433d0e0c69dbffaa1976db792f31f4",
+      "archived_sha256": "891930a9d6b4f985bf673c14723a9bead8433d0e0c69dbffaa1976db792f31f4"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/package.json",
+      "kind": "configuration",
+      "original_sha256": "dd4fad8c15a902e9be0e043e1a71047502e5fa663650e1b80d0dbeac6944cfe3",
+      "archived_sha256": "dd4fad8c15a902e9be0e043e1a71047502e5fa663650e1b80d0dbeac6944cfe3"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/README.md",
+      "kind": "documentation",
+      "original_sha256": "bfd0cc2102f96ade5e357ed94ba88512cb12aaaaf30c0ab3f1c1449a473fec44",
+      "archived_sha256": "bfd0cc2102f96ade5e357ed94ba88512cb12aaaaf30c0ab3f1c1449a473fec44"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/README_XRAY.md",
+      "kind": "documentation",
+      "original_sha256": "1d866c0982fe4c28447293d4a24aa93d6a344aa5aed43b0a561609909b71b9e5",
+      "archived_sha256": "1d866c0982fe4c28447293d4a24aa93d6a344aa5aed43b0a561609909b71b9e5"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/requirements.txt",
+      "kind": "documentation",
+      "original_sha256": "39ce30e7e2a05c8489047f72ac469dc3fa82fbad5c6db5f9f6dfbebd93c49ff5",
+      "archived_sha256": "39ce30e7e2a05c8489047f72ac469dc3fa82fbad5c6db5f9f6dfbebd93c49ff5"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/results/cnn_comparison.csv",
+      "kind": "aggregate_csv",
+      "original_sha256": "720f4fd6b6687812332b29a324ec86d15b1fcaa7ce74ee0f8d9e1ca2cf6285cf",
+      "archived_sha256": "720f4fd6b6687812332b29a324ec86d15b1fcaa7ce74ee0f8d9e1ca2cf6285cf"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/results/cvae_metrics.csv",
+      "kind": "aggregate_csv",
+      "original_sha256": "d5aa86d7d7336ecda353ef9ac7f9d8fd3728a45e76d448df43b77d0b5b8c7b7b",
+      "archived_sha256": "d5aa86d7d7336ecda353ef9ac7f9d8fd3728a45e76d448df43b77d0b5b8c7b7b"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/results/metrics.csv",
+      "kind": "aggregate_csv",
+      "original_sha256": "1576315c6051e4be09db29319544b44f6fb20392f3082ed0b967443ea4043b6b",
+      "archived_sha256": "1576315c6051e4be09db29319544b44f6fb20392f3082ed0b967443ea4043b6b"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/results/xray_cgan_metrics.csv",
+      "kind": "aggregate_csv",
+      "original_sha256": "46b6134834145d06cd392ddf52ae3b3c1c39cce453b129430f65c6fe0f84b037",
+      "archived_sha256": "46b6134834145d06cd392ddf52ae3b3c1c39cce453b129430f65c6fe0f84b037"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/results/xray_cnn_comparison.csv",
+      "kind": "aggregate_csv",
+      "original_sha256": "73775ebea67bf5c47a0298f7d3e3bb01cfabb91d5bb81392a5c78026d4fe3b4d",
+      "archived_sha256": "73775ebea67bf5c47a0298f7d3e3bb01cfabb91d5bb81392a5c78026d4fe3b4d"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/results/xray_cvae_metrics.csv",
+      "kind": "aggregate_csv",
+      "original_sha256": "c6a9a033cd84170cb374e9555784133bb2997953505233a9bdc39d1dfe119018",
+      "archived_sha256": "c6a9a033cd84170cb374e9555784133bb2997953505233a9bdc39d1dfe119018"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/results/xray_denoiser_metrics.csv",
+      "kind": "aggregate_csv",
+      "original_sha256": "0473175cf3c3da98a26103ce15b8b44d2ca0349d210b1ada6356dd34c38440b1",
+      "archived_sha256": "0473175cf3c3da98a26103ce15b8b44d2ca0349d210b1ada6356dd34c38440b1"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/results/xray_fid.csv",
+      "kind": "aggregate_csv",
+      "original_sha256": "871ce46a37657852586b0284cccb94ad6248ee606242575d4fb5d038a417001a",
+      "archived_sha256": "871ce46a37657852586b0284cccb94ad6248ee606242575d4fb5d038a417001a"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/scripts/common.py",
+      "kind": "source",
+      "original_sha256": "a3ed6bdbe00906a85ae90a9558a350659e5a6fb55ea9cb1d2ddf90a444114a1c",
+      "archived_sha256": "a3ed6bdbe00906a85ae90a9558a350659e5a6fb55ea9cb1d2ddf90a444114a1c"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/scripts/denoise.py",
+      "kind": "source",
+      "original_sha256": "08d5589c98718eca1f47d9b383967f460bc9957ceb2a1aeba1f22721f2a5584d",
+      "archived_sha256": "08d5589c98718eca1f47d9b383967f460bc9957ceb2a1aeba1f22721f2a5584d"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/scripts/evaluate.py",
+      "kind": "source",
+      "original_sha256": "b8af7b2fe4b028dd6c6311712d74c757036ed24529e96623c497af587e59ac7c",
+      "archived_sha256": "b8af7b2fe4b028dd6c6311712d74c757036ed24529e96623c497af587e59ac7c"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/scripts/fid_xray.py",
+      "kind": "source",
+      "original_sha256": "03ddd8f16038b6cef6c0fdf71bbb543b7d2c52cca0cf4a267fdcaf8dfab0d7b5",
+      "archived_sha256": "03ddd8f16038b6cef6c0fdf71bbb543b7d2c52cca0cf4a267fdcaf8dfab0d7b5"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/scripts/generate_by_class.py",
+      "kind": "source",
+      "original_sha256": "cf4b32abefbddd732e8a831788ef0a561fe1395184d42eb105d299c92b93b8c1",
+      "archived_sha256": "cf4b32abefbddd732e8a831788ef0a561fe1395184d42eb105d299c92b93b8c1"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/scripts/generate_one.py",
+      "kind": "source",
+      "original_sha256": "761008a3ab245cafff2c76124461b4196f3cee8b0468654293a29aa314d3ba23",
+      "archived_sha256": "761008a3ab245cafff2c76124461b4196f3cee8b0468654293a29aa314d3ba23"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/scripts/generate_samples.py",
+      "kind": "source",
+      "original_sha256": "817e6438cb609588b8c3df152c56452743fc4b89c3358468eb8e3613cd18c154",
+      "archived_sha256": "817e6438cb609588b8c3df152c56452743fc4b89c3358468eb8e3613cd18c154"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/scripts/noise_utils.py",
+      "kind": "source",
+      "original_sha256": "ed543914411740a0ecbc48074e2054b754c53827eb19a124022d6d6627459806",
+      "archived_sha256": "ed543914411740a0ecbc48074e2054b754c53827eb19a124022d6d6627459806"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/scripts/prepare_data.py",
+      "kind": "source",
+      "original_sha256": "61a282ab3aed0d344b3af99dde52f882d8c31de39bb7039535047dcfd6b7615d",
+      "archived_sha256": "61a282ab3aed0d344b3af99dde52f882d8c31de39bb7039535047dcfd6b7615d"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/scripts/prepare_xray.py",
+      "kind": "source",
+      "original_sha256": "3040ff14ecf0015809df4fb63deaacb38c4d3237336a8d3f1afe17a3ee737d55",
+      "archived_sha256": "3040ff14ecf0015809df4fb63deaacb38c4d3237336a8d3f1afe17a3ee737d55"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/scripts/train_cgan_xray.py",
+      "kind": "source",
+      "original_sha256": "cdb05104b1139d6bd112a84402870750fc65bd76efb2f7bb0484e97f12fe938a",
+      "archived_sha256": "cdb05104b1139d6bd112a84402870750fc65bd76efb2f7bb0484e97f12fe938a"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/scripts/train_cnn_compare.py",
+      "kind": "source",
+      "original_sha256": "1330b6669be2ac85a8bdd7bba8d3606abda60f2d54dc8c921d49ed2be40c3c27",
+      "archived_sha256": "1330b6669be2ac85a8bdd7bba8d3606abda60f2d54dc8c921d49ed2be40c3c27"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/scripts/train_cnn_compare_xray.py",
+      "kind": "source",
+      "original_sha256": "e3943679b4c0aeafb29fe9e08b290cfd1527903d72aeed8ca9599aebfe254b56",
+      "archived_sha256": "e3943679b4c0aeafb29fe9e08b290cfd1527903d72aeed8ca9599aebfe254b56"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/scripts/train_cvae.py",
+      "kind": "source",
+      "original_sha256": "66e06c0a7015d3e4b21ff8687ceeeaa50b3b7492d75a76834275d4aa5fe86cf1",
+      "archived_sha256": "66e06c0a7015d3e4b21ff8687ceeeaa50b3b7492d75a76834275d4aa5fe86cf1"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/scripts/train_cvae_xray.py",
+      "kind": "source",
+      "original_sha256": "7a46e71ace74c2ce6832afdfa84dd2e779619d6b0dae0b1d3ecc94f2781ef552",
+      "archived_sha256": "7a46e71ace74c2ce6832afdfa84dd2e779619d6b0dae0b1d3ecc94f2781ef552"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/scripts/train_denoiser.py",
+      "kind": "source",
+      "original_sha256": "266ba8d72c97cffb1401457999d2c13666e8b6c78451fc36b1fd52ec9f9e1d82",
+      "archived_sha256": "266ba8d72c97cffb1401457999d2c13666e8b6c78451fc36b1fd52ec9f9e1d82"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/scripts/train_vae.py",
+      "kind": "source",
+      "original_sha256": "ef39c3aea2ab1ecda2040b3ef6aebb31348c86e638e4bc1e5fcfb4f3d9cc1fda",
+      "archived_sha256": "ef39c3aea2ab1ecda2040b3ef6aebb31348c86e638e4bc1e5fcfb4f3d9cc1fda"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/tmp/pdfs/build_second_review_pdf.py",
+      "kind": "source",
+      "original_sha256": "6ac5bfe24475918df270cf6bd4e03015fa2ba03a3a56639ab31d8c8c0e1eae1c",
+      "archived_sha256": "6ac5bfe24475918df270cf6bd4e03015fa2ba03a3a56639ab31d8c8c0e1eae1c"
+    },
+    {
+      "path": "legacy/source/Synthatic Image Gen/V2_CVAE_Colab.ipynb",
+      "kind": "notebook",
+      "original_sha256": "7d00c431a560896faedfda12b4627af1d977f720e3bf259851644558cbfc94bc",
+      "archived_sha256": "863f2014219e552c4ab8908f1ea22ad4772b64409b0b5c3c18d3d73c6b5507d1"
+    }
+  ]
+}

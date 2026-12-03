@@ -1,0 +1,23 @@
+GENERATE YOUR FIRST SYNTHETIC CHEST X-RAY ON WINDOWS
+
+1. Right-click the downloaded Synthetic_XRay_System_v4_1.zip and choose Extract All.
+2. Open the extracted Synthetic_XRay_System_v4_1 folder.
+3. Double-click GENERATE_XRAY.cmd. Windows may show the name as GENERATE_XRAY.
+   The first launch uses your existing Python 3.13 and installs a few packages.
+   Leave the console open. The first image appears in a separate window.
+4. Click Generate another for a new image or Save PNG to keep it.
+
+The included 256 x 256 chest model runs on your CPU. It needs no image upload,
+diagnosis label or cloud account. After setup, the generator works offline.
+The samples are unlabeled. Some can contain anatomic or marker artifacts.
+
+FOR A 512 x 512 IMAGE WITH A NORMAL OR PNEUMONIA REQUEST
+
+Open https://colab.research.google.com/ in your browser. Click File, then
+Upload notebook, and pick Generate_XRay.ipynb from the extracted folder.
+Choose Runtime, Change runtime type, T4 GPU if available. Click Runtime,
+then Run all. The model downloads once per class in a new runtime.
+Use the play button beside Generate one image for further images.
+
+For measured times and the real-image comparison, open VERIFICATION.md.
+For model licenses, data preparation and research commands, open README.md.

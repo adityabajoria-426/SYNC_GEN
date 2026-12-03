@@ -1,0 +1,30 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.log
+*.tmp
+.ipynb_checkpoints/
+
+# Dependencies
+node_modules/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Windows system files
+Thumbs.db
+Desktop.ini

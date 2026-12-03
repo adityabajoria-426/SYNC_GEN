@@ -1,0 +1,72 @@
+{
+  "model_revision": "9f6e759670e129ee426771126411973e5fedc3c0",
+  "model_onnx_sha256": "04cbede63f33170cbcd6f772ee0e2be86c2456fd23ac7600e3d7cbbe2bc4aa3c",
+  "data_repository": "Purino/chest-xray-pneumonia-256-fullframe-gray",
+  "data_revision": "558d8fad0b36f170a8f706370cc8dba5a7161e3d",
+  "archive_sha256": {
+    "train": "4f6bebedf8da5eccec32704784fb0090d3d6bc27dbf11d5d2f57c3acacd45dd8",
+    "test": "8c2adfe0fe76517412eccd6cab31fd6bd5603c9307458b14f4fe77203bed76d8"
+  },
+  "design": "Published image-level test split, two random disjoint groups. Patient disjointness unverified. Unconditional generation; class and view mixtures uncontrolled.",
+  "seeds": [
+    601,
+    664
+  ],
+  "n_per_arm": 64,
+  "real_a_normal": 22,
+  "real_b_normal": 25,
+  "real_train": 5216,
+  "available_test": 624,
+  "distinct_eligible_test": 618,
+  "exact_test_to_train": 0,
+  "duplicates_inside_synthetic": 0,
+  "exact_synthetic_to_train": 0,
+  "thumbnail_nn": {
+    "real_test_to_train_p99": 0.9945969986915588,
+    "synthetic_to_train_median": 0.9889414310455322,
+    "synthetic_at_or_above_real_p99": 1
+  },
+  "features": {
+    "inception": {
+      "weights_sha256": "6726825d0af5f729cebd5821db510b11b1cfad8faad88a03f1befd49fb9129b2",
+      "real_vs_real": {
+        "frechet": 77.7095991834951,
+        "polynomial_mmd_unbiased": -0.0003201110503776583,
+        "subset_size": 64,
+        "subsets": 1,
+        "subset_sd": null
+      },
+      "real_vs_synthetic": {
+        "frechet": 99.13196019895108,
+        "polynomial_mmd_unbiased": 0.020685614844590194,
+        "subset_size": 64,
+        "subsets": 1,
+        "subset_sd": null
+      }
+    },
+    "xrv": {
+      "weights_sha256": "56524913dd16a906422e8d8b66a7a5c46be1d82eb7ac012d8103776f1aa68899",
+      "real_vs_real": {
+        "frechet": 1.4646382106888414,
+        "polynomial_mmd_unbiased": 1.901754092914487e-05,
+        "subset_size": 64,
+        "subsets": 1,
+        "subset_sd": null
+      },
+      "real_vs_synthetic": {
+        "frechet": 2.3186624653214345,
+        "polynomial_mmd_unbiased": 0.0006885898288575554,
+        "subset_size": 64,
+        "subsets": 1,
+        "subset_sd": null
+      }
+    }
+  },
+  "flagged_pairs": [
+    {
+      "seed": 628,
+      "train_archive_member": "00004/img00004034.png",
+      "cosine": 0.9947882890701294
+    }
+  ]
+}

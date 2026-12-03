@@ -1,0 +1,6 @@
+{
+  "size": 96, "base": 16, "batch": 2, "accumulate": 2, "steps": 500,
+  "lr": 0.0002, "warmup": 25, "ema": 0.995, "condition_dropout": 0.10,
+  "precision": "fp32", "workers": 0, "log_every": 10, "save_every": 100,
+  "val_images": 16, "seed": 42
+}

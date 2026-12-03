@@ -1,0 +1,4 @@
+comparison,n_a,n_b,fid
+real_vs_real,1000,1000,17.32232095086116
+real_vs_cvae,1000,1000,247.9810007199816
+real_vs_denoised_cvae,1000,1000,360.6030961696903
